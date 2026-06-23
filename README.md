@@ -2,6 +2,14 @@
 
 A simple, lightweight, and type-safe translation manager for JavaScript and TypeScript applications. Works perfectly with React, Next.js (App Router / Pages Router), and supports dynamic string formatting.
 
+[![npm
+version](https://img.shields.io/npm/v/@harjs/translation.svg?style=flat-square)](https://www.npmjs.com/package/@harjs/translation)
+[![npm
+downloads](https://img.shields.io/npm/dm/@harjs/translation.svg?style=flat-square)](https://www.npmjs.com/package/@harjs/translation)
+[![license](https://img.shields.io/npm/l/@harjs/translation.svg?style=flat-square)](https://github.com/kaancetin-f/harjs-design-translation/blob/main/LICENSE)
+[![bundle
+size](https://img.shields.io/bundlephobia/minzip/@harjs/translation?style=flat-square)](https://bundlephobia.com/package/@harjs/translation)
+
 ## Features
 
 - **React & Next.js Ready:** Fully compatible with Client Components (`"use client"`).
