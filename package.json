@@ -1,0 +1,38 @@
+{
+  "name": "@harjs/translation",
+  "version": "1.0.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "A simple, lightweight and type-safe translation manager for JavaScript and TypeScript applications.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "npm run clean && tsc",
+    "clean": "rm -rf dist/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaancetin-f/harjs-design-translation.git"
+  },
+  "keywords": [
+    "dictionary",
+    "translation",
+    "translate",
+    "type-safe",
+    "multi-language",
+    "typescript",
+    "harjs"
+  ],
+  "author": "Kaan ÇETİN",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.0.0"
+  }
+}
